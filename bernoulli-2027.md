@@ -7,7 +7,7 @@ heading: Bernoulli Center workshop 03.2027
 Workshop in algebraic geometry at the
 [Bernoulli Center](https://bernoulli.epfl.ch/) within
 [EPFL](https://www.epfl.ch/en/) held
-between 8 and 12 of March 2025, organized by
+between 8 and 12 of March 2027, organized by
 {% include person.html person=site.data.people.roya_beheshti %},
 {% include person.html person=site.data.people.me %},
 {% include person.html person=site.data.people.shibashis_mukhopadhyay %}, and
